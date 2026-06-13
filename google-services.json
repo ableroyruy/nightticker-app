@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "445787368862",
+    "project_id": "nightticker-b9094",
+    "storage_bucket": "nightticker-b9094.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:445787368862:android:b9e665eb799874c85dfa8f",
+        "android_client_info": {
+          "package_name": "com.nightticker.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD3rnVurVlVkRfk_RuPOoca3HJsTujMrzY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

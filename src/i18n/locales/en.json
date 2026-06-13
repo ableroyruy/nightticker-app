@@ -1,0 +1,132 @@
+{
+  "common": {
+    "search": "Search",
+    "favorites": "Favorites",
+    "home": "Home",
+    "ranking": "Ranking",
+    "settings": "Settings",
+    "more": "More",
+    "all": "All",
+    "gainers": "Top Gainers",
+    "losers": "Top Losers",
+    "noData": "No data available",
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "retry": "Retry",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "seeMore": "See more",
+    "viewAll": "View all"
+  },
+  "home": {
+    "searchPlaceholder": "Search stocks, indices, commodities...",
+    "favoritesEmpty": "No favorites yet",
+    "favoritesEmptyHint": "Search for a stock and tap the star to add it",
+    "categories": "Categories"
+  },
+  "search": {
+    "placeholder": "Stock name, ticker...",
+    "recentSearches": "Recent Searches",
+    "popularStocks": "Popular",
+    "noResults": "No results found",
+    "noResultsHint": "Try a different search term"
+  },
+  "favorites": {
+    "title": "Favorites",
+    "empty": "No favorites yet",
+    "emptyHint": "Search for stocks and tap the star to add them here",
+    "goToSearch": "Go to Search"
+  },
+  "ranking": {
+    "title": "Ranking",
+    "gainers": "Gainers",
+    "losers": "Losers",
+    "filters": {
+      "all": "All",
+      "us": "US",
+      "kr": "KR",
+      "jp": "JP",
+      "index": "Index",
+      "etf": "ETF",
+      "commodity": "Commodity",
+      "fx": "FX",
+      "special": "Special"
+    }
+  },
+  "stockDetail": {
+    "prevClose": "Previous Close",
+    "change24h": "24H Change",
+    "changePercent": "24H Change %",
+    "category": "Category",
+    "sector": "Sector",
+    "relatedStocks": "Related Stocks"
+  },
+  "disclaimer": {
+    "title": "Disclaimer",
+    "short": "Prices are for informational purposes only and may differ from official exchange prices. Not financial advice.",
+    "purpose": "NightTicker is a market price information app for informational purposes only.",
+    "dataTitle": "Data Accuracy",
+    "dataDescription": "Prices, change percentages, rankings, and charts provided are for reference only. Data may be delayed, incomplete, or differ from official exchange prices.",
+    "notAdviceTitle": "Not Financial Advice",
+    "notAdviceDescription": "NightTicker does not provide investment advice, financial consulting, or buy/sell recommendations. All information should not be construed as financial advice.",
+    "noGuaranteeTitle": "No Guarantee",
+    "noGuaranteeDescription": "NightTicker does not guarantee the accuracy, completeness, or timeliness of any data. We are not responsible for any errors or omissions.",
+    "responsibilityTitle": "User Responsibility",
+    "responsibilityDescription": "Users are solely responsible for their own investment decisions and any resulting gains or losses. NightTicker is not liable for any financial losses.",
+    "dataSource": "Data may be based on Hyperliquid Market Prices."
+  },
+  "privacy": {
+    "title": "Privacy Policy",
+    "noAccount": "No account creation required",
+    "noPersonalData": "No personal identification information collected",
+    "localStorage": "Favorites and recent searches are stored locally on your device only",
+    "languageStorage": "Language preference is stored locally",
+    "networkRequests": "Network requests may be made to fetch price data",
+    "futureAds": "If advertising is introduced in the future, a separate notice and policy update will be provided"
+  },
+  "dataSource": {
+    "badge": "Hyperliquid Market Price"
+  },
+  "popular": {
+    "title": "Popular Ranking",
+    "description": "Top viewed stocks in the last 24 hours",
+    "timeframe": "Based on page view data from the last 24 hours",
+    "noData": "No ranking data yet",
+    "noDataDescription": "Rankings will appear after users start viewing stocks",
+    "rankUp": "up",
+    "rankDown": "down",
+    "new": "NEW"
+  },
+  "connection": {
+    "connected": "Live",
+    "connecting": "Connecting...",
+    "disconnected": "Offline"
+  },
+  "category": {
+    "US": "US Stocks",
+    "KR": "Korean Stocks",
+    "JP": "Japanese Stocks",
+    "INDEX": "Indices",
+    "ETF": "ETFs",
+    "COMMODITY": "Commodities",
+    "FX": "Currencies",
+    "SPECIAL": "Special",
+    "SEMICONDUCTOR": "Semiconductors"
+  },
+  "sector": {
+    "BigTech": "Big Tech",
+    "Semiconductors": "Semiconductors",
+    "EV": "EV & Auto",
+    "Fintech": "Fintech",
+    "AI": "AI & Data",
+    "Retail": "Retail",
+    "Healthcare": "Healthcare",
+    "Space": "Space & Defense",
+    "Entertainment": "Entertainment",
+    "Energy": "Energy",
+    "Metals": "Metals",
+    "Agriculture": "Agriculture",
+    "Currency": "Currency",
+    "Other": "Other"
+  }
+}

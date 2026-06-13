@@ -1,0 +1,132 @@
+{
+  "common": {
+    "search": "検索",
+    "favorites": "お気に入り",
+    "home": "ホーム",
+    "ranking": "ランキング",
+    "settings": "設定",
+    "more": "もっと見る",
+    "all": "すべて",
+    "gainers": "上昇TOP",
+    "losers": "下落TOP",
+    "noData": "データなし",
+    "loading": "読み込み中...",
+    "error": "エラーが発生しました",
+    "retry": "再試行",
+    "cancel": "キャンセル",
+    "confirm": "確認",
+    "seeMore": "もっと見る",
+    "viewAll": "すべて見る"
+  },
+  "home": {
+    "searchPlaceholder": "株式、指数、商品を検索...",
+    "favoritesEmpty": "お気に入りがありません",
+    "favoritesEmptyHint": "検索で銘柄を見つけて★をタップして追加",
+    "categories": "カテゴリ"
+  },
+  "search": {
+    "placeholder": "銘柄名、ティッカー検索...",
+    "recentSearches": "最近の検索",
+    "popularStocks": "人気",
+    "noResults": "検索結果がありません",
+    "noResultsHint": "別の検索ワードをお試しください"
+  },
+  "favorites": {
+    "title": "お気に入り",
+    "empty": "お気に入りがありません",
+    "emptyHint": "検索で銘柄を見つけて★をタップして追加",
+    "goToSearch": "検索へ"
+  },
+  "ranking": {
+    "title": "ランキング",
+    "gainers": "上昇",
+    "losers": "下落",
+    "filters": {
+      "all": "すべて",
+      "us": "米国",
+      "kr": "韓国",
+      "jp": "日本",
+      "index": "指数",
+      "etf": "ETF",
+      "commodity": "商品",
+      "fx": "為替",
+      "special": "特別"
+    }
+  },
+  "stockDetail": {
+    "prevClose": "前日終値",
+    "change24h": "24時間変動",
+    "changePercent": "24時間変動率",
+    "category": "カテゴリ",
+    "sector": "セクター",
+    "relatedStocks": "関連銘柄"
+  },
+  "disclaimer": {
+    "title": "免責事項",
+    "short": "価格は参考情報であり、公式取引所価格と異なる場合があります。投資助言ではありません。",
+    "purpose": "NightTickerは情報提供を目的とした市場価格情報アプリです。",
+    "dataTitle": "データの正確性",
+    "dataDescription": "提供される価格、変動率、ランキング、チャートは参考情報です。データは遅延、不完全、または公式取引所価格と異なる場合があります。",
+    "notAdviceTitle": "投資助言ではありません",
+    "notAdviceDescription": "NightTickerは投資助言、金融コンサルティング、売買推奨を提供しません。すべての情報は金融アドバイスとして解釈されるべきではありません。",
+    "noGuaranteeTitle": "保証なし",
+    "noGuaranteeDescription": "NightTickerはデータの正確性、完全性、適時性を保証しません。エラーや脱落について責任を負いません。",
+    "responsibilityTitle": "ユーザーの責任",
+    "responsibilityDescription": "ユーザーは自身の投資決定とその結果生じる利益または損失について全責任を負います。NightTickerは金銭的損失について責任を負いません。",
+    "dataSource": "データはHyperliquid Market Pricesに基づく場合があります。"
+  },
+  "privacy": {
+    "title": "プライバシーポリシー",
+    "noAccount": "アカウント作成不要",
+    "noPersonalData": "個人識別情報を収集しません",
+    "localStorage": "お気に入りと最近の検索はデバイスにのみローカル保存",
+    "languageStorage": "言語設定はローカル保存",
+    "networkRequests": "価格データ取得のためネットワーク通信が発生する場合があります",
+    "futureAds": "将来広告が導入される場合は別途通知とポリシー更新を行います"
+  },
+  "dataSource": {
+    "badge": "Hyperliquid Market Price"
+  },
+  "connection": {
+    "connected": "ライブ",
+    "connecting": "接続中...",
+    "disconnected": "オフライン"
+  },
+  "popular": {
+    "title": "人気ランキング",
+    "description": "過去24時間で最も閲覧された銘柄",
+    "timeframe": "過去24時間のページビューデータに基づく",
+    "noData": "ランキングデータがありません",
+    "noDataDescription": "ユーザーが銘柄を閲覧するとデータが表示されます",
+    "rankUp": "上昇",
+    "rankDown": "下落",
+    "new": "NEW"
+  },
+  "category": {
+    "US": "米国株",
+    "KR": "韓国株",
+    "JP": "日本株",
+    "INDEX": "指数",
+    "ETF": "ETF",
+    "COMMODITY": "商品",
+    "FX": "為替",
+    "SPECIAL": "特別",
+    "SEMICONDUCTOR": "半導体"
+  },
+  "sector": {
+    "BigTech": "ビッグテック",
+    "Semiconductors": "半導体",
+    "EV": "EV・自動車",
+    "Fintech": "フィンテック",
+    "AI": "AI",
+    "Retail": "小売",
+    "Healthcare": "ヘルスケア",
+    "Space": "宇宙",
+    "Entertainment": "エンタメ",
+    "Energy": "エネルギー",
+    "Metals": "金属",
+    "Agriculture": "農産物",
+    "Currency": "通貨",
+    "Other": "その他"
+  }
+}

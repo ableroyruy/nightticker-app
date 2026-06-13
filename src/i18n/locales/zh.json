@@ -1,0 +1,132 @@
+{
+  "common": {
+    "search": "搜索",
+    "favorites": "收藏",
+    "home": "首页",
+    "ranking": "排行",
+    "settings": "设置",
+    "more": "更多",
+    "all": "全部",
+    "gainers": "涨幅榜",
+    "losers": "跌幅榜",
+    "noData": "暂无数据",
+    "loading": "加载中...",
+    "error": "发生错误",
+    "retry": "重试",
+    "cancel": "取消",
+    "confirm": "确认",
+    "seeMore": "查看更多",
+    "viewAll": "查看全部"
+  },
+  "home": {
+    "searchPlaceholder": "搜索股票、指数、商品...",
+    "favoritesEmpty": "暂无收藏",
+    "favoritesEmptyHint": "搜索股票并点击星标添加",
+    "categories": "分类"
+  },
+  "search": {
+    "placeholder": "股票名称、代码...",
+    "recentSearches": "最近搜索",
+    "popularStocks": "热门",
+    "noResults": "未找到结果",
+    "noResultsHint": "请尝试其他搜索词"
+  },
+  "favorites": {
+    "title": "收藏",
+    "empty": "收藏为空",
+    "emptyHint": "搜索股票并点击星标添加",
+    "goToSearch": "去搜索"
+  },
+  "ranking": {
+    "title": "排行榜",
+    "gainers": "涨幅",
+    "losers": "跌幅",
+    "filters": {
+      "all": "全部",
+      "us": "美国",
+      "kr": "韩国",
+      "jp": "日本",
+      "index": "指数",
+      "etf": "ETF",
+      "commodity": "大宗商品",
+      "fx": "外汇",
+      "special": "特殊"
+    }
+  },
+  "stockDetail": {
+    "prevClose": "昨收",
+    "change24h": "24小时变动",
+    "changePercent": "24小时涨跌幅",
+    "category": "类别",
+    "sector": "板块",
+    "relatedStocks": "相关股票"
+  },
+  "disclaimer": {
+    "title": "免责声明",
+    "short": "价格仅供参考，可能与官方交易所价格不同。非投资建议。",
+    "purpose": "NightTicker是一款仅供参考的市场价格信息应用。",
+    "dataTitle": "数据准确性",
+    "dataDescription": "提供的价格、涨跌幅、排名和图表仅供参考。数据可能存在延迟、不完整或与官方交易所价格不同。",
+    "notAdviceTitle": "非投资建议",
+    "notAdviceDescription": "NightTicker不提供投资建议、金融咨询或买卖推荐。所有信息不应被视为金融建议。",
+    "noGuaranteeTitle": "不保证",
+    "noGuaranteeDescription": "NightTicker不保证数据的准确性、完整性或及时性。我们对任何错误或遗漏不承担责任。",
+    "responsibilityTitle": "用户责任",
+    "responsibilityDescription": "用户对自己的投资决策及由此产生的盈亏承担全部责任。NightTicker对任何财务损失不承担责任。",
+    "dataSource": "数据可能基于Hyperliquid Market Prices。"
+  },
+  "privacy": {
+    "title": "隐私政策",
+    "noAccount": "无需创建账户",
+    "noPersonalData": "不收集个人身份信息",
+    "localStorage": "收藏和最近搜索仅存储在您的设备本地",
+    "languageStorage": "语言偏好本地存储",
+    "networkRequests": "获取价格数据时可能发起网络请求",
+    "futureAds": "如未来引入广告，将另行通知并更新政策"
+  },
+  "dataSource": {
+    "badge": "Hyperliquid Market Price"
+  },
+  "connection": {
+    "connected": "实时",
+    "connecting": "连接中...",
+    "disconnected": "离线"
+  },
+  "popular": {
+    "title": "热门排行",
+    "description": "过去24小时内浏览最多的股票",
+    "timeframe": "基于过去24小时的页面浏览数据",
+    "noData": "暂无排名数据",
+    "noDataDescription": "用户开始浏览股票后将显示数据",
+    "rankUp": "上升",
+    "rankDown": "下降",
+    "new": "NEW"
+  },
+  "category": {
+    "US": "美股",
+    "KR": "韩股",
+    "JP": "日股",
+    "INDEX": "指数",
+    "ETF": "ETF",
+    "COMMODITY": "大宗商品",
+    "FX": "外汇",
+    "SPECIAL": "特殊",
+    "SEMICONDUCTOR": "半导体"
+  },
+  "sector": {
+    "BigTech": "科技巨头",
+    "Semiconductors": "半导体",
+    "EV": "电动汽车",
+    "Fintech": "金融科技",
+    "AI": "人工智能",
+    "Retail": "零售",
+    "Healthcare": "医疗健康",
+    "Space": "航天",
+    "Entertainment": "娱乐",
+    "Energy": "能源",
+    "Metals": "金属",
+    "Agriculture": "农产品",
+    "Currency": "货币",
+    "Other": "其他"
+  }
+}

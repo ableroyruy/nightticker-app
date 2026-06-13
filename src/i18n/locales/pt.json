@@ -1,0 +1,132 @@
+{
+  "common": {
+    "search": "Buscar",
+    "favorites": "Favoritos",
+    "home": "Início",
+    "ranking": "Ranking",
+    "settings": "Configurações",
+    "more": "Mais",
+    "all": "Todos",
+    "gainers": "Maiores altas",
+    "losers": "Maiores baixas",
+    "noData": "Sem dados",
+    "loading": "Carregando...",
+    "error": "Ocorreu um erro",
+    "retry": "Tentar novamente",
+    "cancel": "Cancelar",
+    "confirm": "Confirmar",
+    "seeMore": "Ver mais",
+    "viewAll": "Ver tudo"
+  },
+  "home": {
+    "searchPlaceholder": "Buscar ações, índices, commodities...",
+    "favoritesEmpty": "Sem favoritos",
+    "favoritesEmptyHint": "Busque uma ação e toque na estrela para adicionar",
+    "categories": "Categorias"
+  },
+  "search": {
+    "placeholder": "Nome, símbolo...",
+    "recentSearches": "Buscas recentes",
+    "popularStocks": "Populares",
+    "noResults": "Sem resultados",
+    "noResultsHint": "Tente outro termo"
+  },
+  "favorites": {
+    "title": "Favoritos",
+    "empty": "Sem favoritos",
+    "emptyHint": "Busque ações e toque na estrela para adicionar",
+    "goToSearch": "Ir para busca"
+  },
+  "ranking": {
+    "title": "Ranking",
+    "gainers": "Altas",
+    "losers": "Baixas",
+    "filters": {
+      "all": "Todos",
+      "us": "EUA",
+      "kr": "Coreia",
+      "jp": "Japão",
+      "index": "Índices",
+      "etf": "ETF",
+      "commodity": "Commodities",
+      "fx": "Moedas",
+      "special": "Especial"
+    }
+  },
+  "stockDetail": {
+    "prevClose": "Fechamento anterior",
+    "change24h": "Variação 24H",
+    "changePercent": "Variação % 24H",
+    "category": "Categoria",
+    "sector": "Setor",
+    "relatedStocks": "Ações relacionadas"
+  },
+  "disclaimer": {
+    "title": "Aviso legal",
+    "short": "Os preços são apenas informativos e podem diferir dos preços oficiais. Não é aconselhamento financeiro.",
+    "purpose": "NightTicker é um aplicativo de informações de preços de mercado apenas para fins informativos.",
+    "dataTitle": "Precisão dos dados",
+    "dataDescription": "Os preços, percentuais de variação, rankings e gráficos são apenas para referência. Os dados podem estar atrasados, incompletos ou diferir dos preços oficiais.",
+    "notAdviceTitle": "Não é aconselhamento financeiro",
+    "notAdviceDescription": "NightTicker não fornece aconselhamento de investimento, consultoria financeira ou recomendações de compra/venda.",
+    "noGuaranteeTitle": "Sem garantias",
+    "noGuaranteeDescription": "NightTicker não garante a precisão, completude ou pontualidade dos dados. Não somos responsáveis por erros ou omissões.",
+    "responsibilityTitle": "Responsabilidade do usuário",
+    "responsibilityDescription": "Os usuários são responsáveis por suas próprias decisões de investimento e ganhos ou perdas resultantes. NightTicker não é responsável por perdas financeiras.",
+    "dataSource": "Os dados podem ser baseados em Hyperliquid Market Prices."
+  },
+  "privacy": {
+    "title": "Política de privacidade",
+    "noAccount": "Não é necessário criar conta",
+    "noPersonalData": "Não coletamos informações pessoais",
+    "localStorage": "Favoritos e buscas recentes são armazenados apenas localmente",
+    "languageStorage": "Preferência de idioma armazenada localmente",
+    "networkRequests": "Requisições de rede podem ser feitas para obter dados de preços",
+    "futureAds": "Se anúncios forem introduzidos, um aviso e atualização de política serão fornecidos"
+  },
+  "dataSource": {
+    "badge": "Hyperliquid Market Price"
+  },
+  "connection": {
+    "connected": "Ao vivo",
+    "connecting": "Conectando...",
+    "disconnected": "Offline"
+  },
+  "popular": {
+    "title": "Ranking Popular",
+    "description": "Ações mais visualizadas nas últimas 24 horas",
+    "timeframe": "Baseado em dados de visualização das últimas 24 horas",
+    "noData": "Sem dados de ranking ainda",
+    "noDataDescription": "Dados de ranking aparecerão após usuários começarem a visualizar ações",
+    "rankUp": "subiu",
+    "rankDown": "caiu",
+    "new": "NOVO"
+  },
+  "category": {
+    "US": "Ações EUA",
+    "KR": "Ações Coreanas",
+    "JP": "Ações Japonesas",
+    "INDEX": "Índices",
+    "ETF": "ETFs",
+    "COMMODITY": "Commodities",
+    "FX": "Moedas",
+    "SPECIAL": "Especial",
+    "SEMICONDUCTOR": "Semicondutores"
+  },
+  "sector": {
+    "BigTech": "Big Tech",
+    "Semiconductors": "Semicondutores",
+    "EV": "EV & Auto",
+    "Fintech": "Fintech",
+    "AI": "IA & Dados",
+    "Retail": "Varejo",
+    "Healthcare": "Saúde",
+    "Space": "Espaço & Defesa",
+    "Entertainment": "Entretenimento",
+    "Energy": "Energia",
+    "Metals": "Metais",
+    "Agriculture": "Agricultura",
+    "Currency": "Moeda",
+    "Other": "Outros"
+  }
+}
